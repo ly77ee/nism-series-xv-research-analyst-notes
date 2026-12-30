@@ -164,7 +164,3 @@ Community feedback helps keep study resources accurate and clear. Depending on t
 Please ensure any suggested edits preserve the educational tone, accuracy, and chapter naming structure of the repository. All submissions remain subject to maintainer review and are not automatically accepted.
 
 ---
-
-## Licence and Usage Rights
-
-No `LICENSE` file is currently included in this repository. Accordingly, this repository does not grant an open-source licence or blanket permission to redistribute, republish, or commercially exploit the material. All usage and redistribution rights remain subject to applicable copyright law and the licensing status specified by the repository owner.
