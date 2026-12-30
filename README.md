@@ -120,27 +120,6 @@ Using the vault inside Obsidian allows you to:
 
 ---
 
-## Formulas and Mathematical Rendering
-
-The notes use LaTeX-compatible mathematical syntax, which Obsidian renders natively through its built-in **MathJax** engine without requiring third-party plugins.
-
-Two delimiter formats are used across the chapters:
-
-- **Inline equations** (rendered within a sentence using single `$` signs):
-
-```markdown
-$P/E = \frac{\text{Market Price per Share}}{\text{Earnings per Share}}$
-```
-
-- **Standalone display equations** (rendered centred on their own line using `$$` blocks):
-
-```markdown
-$$
-ROE = \frac{\text{Net Income}}{\text{Average Shareholders' Equity}} \times 100
-$$
-```
-
-Mathematical expressions are best read inside Obsidian (or another MathJax/KaTeX-capable Markdown viewer such as GitHub's web renderer) rather than a plain-text editor, where raw LaTeX commands remain unrendered.
 
 ---
 
