@@ -2,7 +2,8 @@
 
 Obsidian-compatible Markdown study notes covering the NISM Series XV: Research Analyst certification syllabus, featuring structured chapter notes, mathematical formulas, worked examples, and cross-chapter internal links.
 
----
+<img width="1123" height="853" alt="image" src="https://github.com/user-attachments/assets/4e3b55c2-2aac-49c1-9aa3-49057b23ce6c" />
+
 
 ## About This Repository
 
